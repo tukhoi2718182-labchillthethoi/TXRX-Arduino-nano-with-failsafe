@@ -164,13 +164,12 @@ When communication is restored, the receiver automatically resumes normal operat
 - PWM outputs and Fail-safe behavior should be tested before connecting motors or high-power actuators.
 - Arduino Nano pins D0 and D1 share functions with hardware UART and require special attention during programming and debugging.
 
-## 11. Project License
+## 11. License
 
-This project is developed for educational, experimental, and research purposes in Robotics, Automation, and Mechatronics.
+This project is licensed under the MIT License.
 
----
+You are free to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of this software, subject to the conditions of the MIT License.
 
-**Developed using Arduino Nano & NRF24L01**
+See the [LICENSE](LICENSE) file for more information.
 
-*8-Channel RC Wireless Control System*
-
+Copyright (c) 2026
